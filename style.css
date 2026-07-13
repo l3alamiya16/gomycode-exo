@@ -1,0 +1,105 @@
+.main-container {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-content: center; 
+    flex-direction: column;
+    width: 600px;
+    border: 1px;
+    border-radius: 15px;
+    background-color: aliceblue;
+    box-shadow: 10px 10px 10px ;
+    
+}
+
+body {
+    background-image: linear-gradient(to bottom, blue, aqua);
+    display: flex;
+    justify-content: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#img {
+    border: 1px;
+    border-radius: 15px;
+}
+
+.cont {
+    border: 1px;
+    border-radius: 15px;
+    background-color: aquamarine;
+    width: 500px;
+    max-height: 50px;
+    padding: 20px;
+    
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+}
+
+#big-cont {
+    display: flex;
+    align-items: center;
+    align-items: space-between;
+    text-align: center;
+    flex-direction: column;
+    gap: 20px;
+} 
+
+
+table  {
+    border: 3px;
+    border-style: solid;
+    color: black;
+  
+}
+
+td {
+     border: 3px;
+    border-style: solid;
+    color: black;
+  
+}
+
+tr {
+     border: 3px;
+    border-style: solid;
+    color: black;
+}
+
+th {
+    background-color: blue ;
+    color: white;
+}
+
+
+#btn {
+    border: 1px;
+    border-radius: 15px;
+    background-color:  blue;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+     width: 500px;
+    height: 50px;
+    margin: 50px;
+    
+}
+
+
+#btn:hover {
+    width: 550px;
+    height: 70px;
+    background-color: aquamarine;
+    transition: 0.5s;
+}
